@@ -13,11 +13,9 @@ Solución 100 % Python: Flask en el servidor y SQLite para los datos.
     python -m pytest -q
     python app.py            # http://127.0.0.1:5000
 
-Contraseña del responsable (demo): `responsable-demo`. Cámbiala con la variable `BECAS_PASSWORD`
-y define también `SECRET_KEY`. Números de control de prueba: 26000001 a 26000030 (inventados).
-
+Números de control de prueba: 26000001 a 26000030 (inventados).
 ## Demo en línea
-Enlace: _(pega aquí el enlace de PythonAnywhere)_
+Enlace: _(https://cause.pythonanywhere.com/)_
 
 ## Importante
 Todos los datos son inventados; no captures datos reales. Los correos se simulan y quedan en la bitácora de avisos.
